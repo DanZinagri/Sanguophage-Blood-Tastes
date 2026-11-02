@@ -43,7 +43,7 @@
     <hediff>BT_Taste_Elven</hediff>
   </BloodTastes.BloodTasteDef>
 
-  <HediffDef ParentName="BT_BloodTasteBase" MayRequireAnyOf="ICC.FOV.ELVES,DevDesigner.Elves,DevDesigner.Elves.Continued,RedMattis.BigSmall">
+  <HediffDef ParentName="BT_BloodTasteBase" MayRequireAnyOf="ICC.FOV.ELVES,DevDesigner.Elves,DevDesigner.Elves.Continued,RedMattis.BigSmall,JoeOwnage.5eXenos">
     <defName>BT_Taste_DarkElf</defName>
     <label>dark elf blood</label>
     <description>Shadowed elven blood. The drinker moves like a whisper.</description>
@@ -58,18 +58,19 @@
     </stages>
   </HediffDef>
 
-  <BloodTastes.BloodTasteDef MayRequireAnyOf="ICC.FOV.ELVES,DevDesigner.Elves,DevDesigner.Elves.Continued,RedMattis.BigSmall">
+  <BloodTastes.BloodTasteDef MayRequireAnyOf="ICC.FOV.ELVES,DevDesigner.Elves,DevDesigner.Elves.Continued,RedMattis.BigSmall,JoeOwnage.5eXenos">
     <defName>BT_DarkElf</defName>
     <!-- dark elf, dark elf, Svartalf -->
     <xenotypes>
       <li>TOV_DarkElf</li>
       <li>DevDesigner_XenotypeDarkElves</li>
       <li>BS_Svartalf</li>
+      <li>Joe_DarkElf_Xeno</li>
     </xenotypes>
     <hediff>BT_Taste_DarkElf</hediff>
   </BloodTastes.BloodTasteDef>
 
-  <HediffDef ParentName="BT_BloodTasteBase" MayRequireAnyOf="ICC.FOV.ELVES,DevDesigner.Elves,DevDesigner.Elves.Continued">
+  <HediffDef ParentName="BT_BloodTasteBase" MayRequireAnyOf="ICC.FOV.ELVES,DevDesigner.Elves,DevDesigner.Elves.Continued,JoeOwnage.5eXenos">
     <defName>BT_Taste_WildElf</defName>
     <label>wild elf blood</label>
     <description>Green-tasting woodland blood. The drinker feels at home among trees and game trails.</description>
@@ -84,12 +85,13 @@
     </stages>
   </HediffDef>
 
-  <BloodTastes.BloodTasteDef MayRequireAnyOf="ICC.FOV.ELVES,DevDesigner.Elves,DevDesigner.Elves.Continued">
+  <BloodTastes.BloodTasteDef MayRequireAnyOf="ICC.FOV.ELVES,DevDesigner.Elves,DevDesigner.Elves.Continued,JoeOwnage.5eXenos">
     <defName>BT_WildElf</defName>
     <!-- Wild Elf, wood elf -->
     <xenotypes>
       <li>TOV_WildElf</li>
       <li>DevDesigner_XenotypeWoodElves</li>
+      <li>Joe_WoodElf_Xeno</li>
     </xenotypes>
     <hediff>BT_Taste_WildElf</hediff>
   </BloodTastes.BloodTasteDef>

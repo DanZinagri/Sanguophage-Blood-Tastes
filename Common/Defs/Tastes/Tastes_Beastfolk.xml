@@ -6,7 +6,7 @@
        (SM_ = Big and Small, VEF_ / VEF. = Vanilla Expanded, EBSG_ = EBSG) are only used where every listed mod
        requires that framework. -->
 
-  <HediffDef ParentName="BT_BloodTasteBase" MayRequireAnyOf="RedMattis.Undead,vanillaracesexpanded.lycanthrope">
+  <HediffDef ParentName="BT_BloodTasteBase" MayRequireAnyOf="RedMattis.Undead,vanillaracesexpanded.lycanthrope,JoeOwnage.5eXenos">
     <defName>BT_Taste_Lycan</defName>
     <label>lycan blood</label>
     <description>Wolf-blood that carries the curse's strength without the change.</description>
@@ -23,13 +23,14 @@
     </stages>
   </HediffDef>
 
-  <BloodTastes.BloodTasteDef MayRequireAnyOf="RedMattis.Undead,vanillaracesexpanded.lycanthrope">
+  <BloodTastes.BloodTasteDef MayRequireAnyOf="RedMattis.Undead,vanillaracesexpanded.lycanthrope,JoeOwnage.5eXenos">
     <defName>BT_Lycan</defName>
     <!-- Lycanthrope, lycan, wolfman -->
     <xenotypes>
       <li>VU_Lycantrope</li>
       <li>VRE_Lycan</li>
       <li>VRE_Wolfman</li>
+      <li>Joe_Shifter_Xeno</li>
     </xenotypes>
     <hediff>BT_Taste_Lycan</hediff>
   </BloodTastes.BloodTasteDef>

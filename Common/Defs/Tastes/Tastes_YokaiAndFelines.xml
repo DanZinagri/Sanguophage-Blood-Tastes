@@ -60,7 +60,7 @@
     <hediff>BT_Taste_Kitsune</hediff>
   </BloodTastes.BloodTasteDef>
 
-  <HediffDef ParentName="BT_BloodTasteBase" MayRequireAnyOf="DanZinagri.BigSmall.Catfolk,RedMattis.Yokai,Erin.AuronyaBiotech,cyanobot.CyanobotsGenes,Erin.Auraeyl">
+  <HediffDef ParentName="BT_BloodTasteBase" MayRequireAnyOf="DanZinagri.BigSmall.Catfolk,RedMattis.Yokai,Erin.AuronyaBiotech,cyanobot.CyanobotsGenes,Erin.Auraeyl,JoeOwnage.5eXenos">
     <defName>BT_Taste_Feline</defName>
     <label>feline blood</label>
     <description>Lithe cat blood. The drinker moves quietly and lands on their feet.</description>
@@ -75,7 +75,7 @@
     </stages>
   </HediffDef>
 
-  <BloodTastes.BloodTasteDef MayRequireAnyOf="DanZinagri.BigSmall.Catfolk,RedMattis.Yokai,Erin.AuronyaBiotech,cyanobot.CyanobotsGenes,Erin.Auraeyl">
+  <BloodTastes.BloodTasteDef MayRequireAnyOf="DanZinagri.BigSmall.Catfolk,RedMattis.Yokai,Erin.AuronyaBiotech,cyanobot.CyanobotsGenes,Erin.Auraeyl,JoeOwnage.5eXenos">
     <defName>BT_Feline</defName>
     <!-- catfolk, Pantherakin, Werecat, Cait Sith, nekomata, auronya, kitlin, auraeyl -->
     <xenotypes>
@@ -87,6 +87,7 @@
       <li>ERN_Auronya</li>
       <li>Kitlin</li>
       <li>ERN_Auraeyl</li>
+      <li>Joe_Tabaxi_Xeno</li>
     </xenotypes>
     <hediff>BT_Taste_Feline</hediff>
   </BloodTastes.BloodTasteDef>

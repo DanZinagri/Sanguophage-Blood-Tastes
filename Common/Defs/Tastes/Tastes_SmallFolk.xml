@@ -6,7 +6,7 @@
        (SM_ = Big and Small, VEF_ / VEF. = Vanilla Expanded, EBSG_ = EBSG) are only used where every listed mod
        requires that framework. -->
 
-  <HediffDef ParentName="BT_BloodTasteBase" MayRequireAnyOf="RedMattis.BigSmall,det.stoneborn">
+  <HediffDef ParentName="BT_BloodTasteBase" MayRequireAnyOf="RedMattis.BigSmall,det.stoneborn,JoeOwnage.5eXenos">
     <defName>BT_Taste_Dwarven</defName>
     <label>dwarven blood</label>
     <description>Hard, mineral-rich blood from the forge-folk. The drinker's hands itch for stone and metal.</description>
@@ -22,12 +22,13 @@
     </stages>
   </HediffDef>
 
-  <BloodTastes.BloodTasteDef MayRequireAnyOf="RedMattis.BigSmall,det.stoneborn">
+  <BloodTastes.BloodTasteDef MayRequireAnyOf="RedMattis.BigSmall,det.stoneborn,JoeOwnage.5eXenos">
     <defName>BT_Dwarven</defName>
     <!-- Dvergr, stoneborn -->
     <xenotypes>
       <li>BS_Dwarf</li>
       <li>Stoneborn</li>
+      <li>Joe_MountainDwarf_Xeno</li>
     </xenotypes>
     <hediff>BT_Taste_Dwarven</hediff>
   </BloodTastes.BloodTasteDef>

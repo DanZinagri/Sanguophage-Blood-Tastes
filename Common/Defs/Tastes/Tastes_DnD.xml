@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Joe's DnD Xenotypes (requires Big and Small and VEF, so SM_ and VEF_ stats are safe). Its mountain dwarf, dark elf,
+       wood elf, tabaxi and shifter share the Dwarven, DarkElf, WildElf, Feline and Lycan tastes. Undead and warforged
+       are left out because they can't be bitten. -->
+
+  <HediffDef ParentName="BT_BloodTasteBase" MayRequire="JoeOwnage.5eXenos">
+    <defName>BT_Taste_HillDwarf</defName>
+    <label>hill dwarf blood</label>
+    <description>Stout, ale-soaked hill dwarf blood. The drinker feels sturdy, sociable and ready for a brawl, if in no great hurry.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <ToxicResistance>0.15</ToxicResistance>
+          <SocialImpact>0.05</SocialImpact>
+          <MoveSpeed>-0.1</MoveSpeed>
+        </statOffsets>
+        <statFactors>
+          <MeleeDamageFactor>1.1</MeleeDamageFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <BloodTastes.BloodTasteDef MayRequire="JoeOwnage.5eXenos">
+    <defName>BT_HillDwarf</defName>
+    <xenotypes>
+      <li>Joe_HillDwarf_Xeno</li>
+    </xenotypes>
+    <hediff>BT_Taste_HillDwarf</hediff>
+  </BloodTastes.BloodTasteDef>
+
+  <HediffDef ParentName="BT_BloodTasteBase" MayRequire="JoeOwnage.5eXenos">
+    <defName>BT_Taste_Orc</defName>
+    <label>orc blood</label>
+    <description>Hot, savage orc blood. The drinker swells with brute strength and shrugs off the heat, and thinking gets harder.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <ComfyTemperatureMax>6</ComfyTemperatureMax>
+          <GlobalLearningFactor>-0.15</GlobalLearningFactor>
+          <SocialImpact>-0.1</SocialImpact>
+        </statOffsets>
+        <statFactors>
+          <MeleeDamageFactor>1.15</MeleeDamageFactor>
+          <SM_BodySizeMultiplier>1.05</SM_BodySizeMultiplier>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <BloodTastes.BloodTasteDef MayRequire="JoeOwnage.5eXenos">
+    <defName>BT_Orc</defName>
+    <xenotypes>
+      <li>Joe_Orc_Xeno</li>
+    </xenotypes>
+    <hediff>BT_Taste_Orc</hediff>
+  </BloodTastes.BloodTasteDef>
+
+  <HediffDef ParentName="BT_BloodTasteBase" MayRequire="JoeOwnage.5eXenos">
+    <defName>BT_Taste_Loxodon</defName>
+    <label>loxodon blood</label>
+    <description>Slow, patient loxodon blood. The drinker's hide feels thicker and their memory sharper, and they move and strike without haste.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <GlobalLearningFactor>0.1</GlobalLearningFactor>
+          <ArmorRating_Blunt>0.08</ArmorRating_Blunt>
+          <ArmorRating_Sharp>0.05</ArmorRating_Sharp>
+          <MoveSpeed>-0.2</MoveSpeed>
+        </statOffsets>
+        <statFactors>
+          <SM_ConcussiveDmgMult>0.9</SM_ConcussiveDmgMult>
+          <MeleeDamageFactor>0.9</MeleeDamageFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <BloodTastes.BloodTasteDef MayRequire="JoeOwnage.5eXenos">
+    <defName>BT_Loxodon</defName>
+    <xenotypes>
+      <li>Joe_Loxodon_Xeno</li>
+    </xenotypes>
+    <hediff>BT_Taste_Loxodon</hediff>
+  </BloodTastes.BloodTasteDef>
+
+  <HediffDef ParentName="BT_BloodTasteBase" MayRequire="JoeOwnage.5eXenos">
+    <defName>BT_Taste_TorduneLoxodon</defName>
+    <label>tordune loxodon blood</label>
+    <description>Sly blood from a one-eyed loxodon rogue. The drinker feels light on their feet and quick with a blade, though their vision swims a little.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <MeleeDodgeChance>8</MeleeDodgeChance>
+          <MeleeHitChance>5</MeleeHitChance>
+          <HuntingStealth>0.2</HuntingStealth>
+          <PawnTrapSpringChance>-0.2</PawnTrapSpringChance>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Sight</capacity>
+            <offset>-0.1</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <BloodTastes.BloodTasteDef MayRequire="JoeOwnage.5eXenos">
+    <defName>BT_TorduneLoxodon</defName>
+    <xenotypes>
+      <li>Joe_TorduneLoxo_Xeno</li>
+    </xenotypes>
+    <hediff>BT_Taste_TorduneLoxodon</hediff>
+  </BloodTastes.BloodTasteDef>
+
+  <HediffDef ParentName="BT_BloodTasteBase" MayRequire="JoeOwnage.5eXenos">
+    <defName>BT_Taste_Dragonborn</defName>
+    <label>dragonborn blood</label>
+    <description>Scalding draconic blood. The drinker's skin hardens and stops fearing flame, but their body grows heavy and misses the warmth.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Heat>0.2</ArmorRating_Heat>
+          <ArmorRating_Sharp>0.05</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.05</ArmorRating_Blunt>
+          <MoveSpeed>-0.2</MoveSpeed>
+          <ComfyTemperatureMin>3</ComfyTemperatureMin>
+        </statOffsets>
+        <statFactors>
+          <Flammability>0.5</Flammability>
+          <SM_BodySizeMultiplier>1.1</SM_BodySizeMultiplier>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <BloodTastes.BloodTasteDef MayRequire="JoeOwnage.5eXenos">
+    <defName>BT_Dragonborn</defName>
+    <xenotypes>
+      <li>Joe_Dragonborn_Xeno</li>
+    </xenotypes>
+    <hediff>BT_Taste_Dragonborn</hediff>
+  </BloodTastes.BloodTasteDef>
+
+</Defs>
