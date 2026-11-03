@@ -119,4 +119,36 @@
     <hediff>BT_Taste_Fowl</hediff>
   </BloodTastes.BloodTasteDef>
 
+  <!-- Avian Xenotype - Eagle (its frameworks add no stats, so vanilla only). -->
+  <HediffDef ParentName="BT_BloodTasteBase" MayRequire="Drifter.AvianEagle">
+    <defName>BT_Taste_Eagle</defName>
+    <label>eagle blood</label>
+    <description>Fierce eagle blood. The horizon snaps into focus, and the drinker's aim locks on with a predator's speed.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <ShootingAccuracyPawn>3</ShootingAccuracyPawn>
+          <MoveSpeed>0.2</MoveSpeed>
+        </statOffsets>
+        <statFactors>
+          <AimingDelayFactor>0.85</AimingDelayFactor>
+        </statFactors>
+        <capMods>
+          <li>
+            <capacity>Sight</capacity>
+            <offset>0.15</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <BloodTastes.BloodTasteDef MayRequire="Drifter.AvianEagle">
+    <defName>BT_Eagle</defName>
+    <xenotypes>
+      <li>Drifter_Avian_Eagle</li>
+    </xenotypes>
+    <hediff>BT_Taste_Eagle</hediff>
+  </BloodTastes.BloodTasteDef>
+
 </Defs>
