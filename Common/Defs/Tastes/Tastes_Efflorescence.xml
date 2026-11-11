@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Skeletal Efflorescence (requires Anomaly, whose stage regeneration this uses: N = HP healed per day). -->
+  <HediffDef ParentName="BT_BloodTasteBase" MayRequire="Eo3.SkeletalEfflorescence">
+    <defName>BT_Taste_Efflorescence</defName>
+    <label>efflorescence blood</label>
+    <description>More liquid marrow than blood, this concoction carries regenerative and disturbing properties.</description>
+    <stages>
+      <li>
+        <regeneration>20</regeneration>
+        <statOffsets>
+          <MentalBreakThreshold>0.05</MentalBreakThreshold>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <BloodTastes.BloodTasteDef MayRequire="Eo3.SkeletalEfflorescence">
+    <defName>BT_Efflorescence</defName>
+    <xenotypes>
+      <li>Eo3_SkeletalEfflorescenceRace</li>
+    </xenotypes>
+    <hediff>BT_Taste_Efflorescence</hediff>
+  </BloodTastes.BloodTasteDef>
+
+</Defs>

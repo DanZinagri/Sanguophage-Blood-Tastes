@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Big and Small - Lepthera (requires Big and Small - Framework and VEF, so SM_ and VEF_ stats are safe). Mycoth only
+       exists with Alpha Genes and Lunaveth only with Genes & More, so their tastes require those too. -->
+
+  <HediffDef ParentName="BT_BloodTasteBase" MayRequire="DanZinagri.BigSmall.Lepthera">
+    <defName>BT_Taste_Aurelith</defName>
+    <label>aurelith blood</label>
+    <description>Rich, honeyed blood of the imperial moths. The drinker carries themself like royalty, mind open and steps unhurried, dodging blows in a haze of fine dust.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <SocialImpact>0.1</SocialImpact>
+          <PsychicSensitivity>0.1</PsychicSensitivity>
+          <MeleeDodgeChance>6</MeleeDodgeChance>
+          <MoveSpeed>-0.15</MoveSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <BloodTastes.BloodTasteDef MayRequire="DanZinagri.BigSmall.Lepthera">
+    <defName>BT_Aurelith</defName>
+    <xenotypes>
+      <li>Lepthera_Aurelith</li>
+    </xenotypes>
+    <hediff>BT_Taste_Aurelith</hediff>
+  </BloodTastes.BloodTasteDef>
+
+  <HediffDef ParentName="BT_BloodTasteBase" MayRequire="DanZinagri.BigSmall.Lepthera">
+    <defName>BT_Taste_Noctyra</defName>
+    <label>noctyra blood</label>
+    <description>Bitter, venom-laced moth blood. The drinker shrugs off poisons and stalks like a night hunter, but flame frightens them.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <ToxicResistance>0.25</ToxicResistance>
+          <HuntingStealth>0.15</HuntingStealth>
+        </statOffsets>
+        <statFactors>
+          <MeleeDamageFactor>1.1</MeleeDamageFactor>
+          <Flammability>1.25</Flammability>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <BloodTastes.BloodTasteDef MayRequire="DanZinagri.BigSmall.Lepthera">
+    <defName>BT_Noctyra</defName>
+    <xenotypes>
+      <li>Lepthera_Noctyra</li>
+    </xenotypes>
+    <hediff>BT_Taste_Noctyra</hediff>
+  </BloodTastes.BloodTasteDef>
+
+  <HediffDef ParentName="BT_BloodTasteBase" MayRequire="DanZinagri.BigSmall.Lepthera">
+    <defName>BT_Taste_Cindrathi</defName>
+    <label>cindrathi blood</label>
+    <description>Smouldering, ember-bright moth blood. The drinker's skin warms and stops fearing fire, and the cold bites harder.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <ArmorRating_Heat>0.15</ArmorRating_Heat>
+          <ComfyTemperatureMax>10</ComfyTemperatureMax>
+          <ComfyTemperatureMin>4</ComfyTemperatureMin>
+        </statOffsets>
+        <statFactors>
+          <Flammability>0.5</Flammability>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <BloodTastes.BloodTasteDef MayRequire="DanZinagri.BigSmall.Lepthera">
+    <defName>BT_Cindrathi</defName>
+    <xenotypes>
+      <li>Lepthera_Cindrathi</li>
+    </xenotypes>
+    <hediff>BT_Taste_Cindrathi</hediff>
+  </BloodTastes.BloodTasteDef>
+
+  <HediffDef ParentName="BT_BloodTasteBase" MayRequire="DanZinagri.BigSmall.Lepthera,sarg.alphagenes">
+    <defName>BT_Taste_Mycoth</defName>
+    <label>mycoth blood</label>
+    <description>Spore-thick, faintly rotten blood. The fungus in it knits the drinker's wounds and feeds their hunger, and weighs down their limbs.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <InjuryHealingFactor>0.5</InjuryHealingFactor>
+          <ImmunityGainSpeed>0.15</ImmunityGainSpeed>
+          <HemogenGainFactor>0.1</HemogenGainFactor>
+          <MoveSpeed>-0.15</MoveSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <BloodTastes.BloodTasteDef MayRequire="DanZinagri.BigSmall.Lepthera,sarg.alphagenes">
+    <defName>BT_Mycoth</defName>
+    <xenotypes>
+      <li>Lepthera_Mycoth</li>
+    </xenotypes>
+    <hediff>BT_Taste_Mycoth</hediff>
+  </BloodTastes.BloodTasteDef>
+
+  <HediffDef ParentName="BT_BloodTasteBase" MayRequire="DanZinagri.BigSmall.Lepthera,RedMattis.BigSmall.Core">
+    <defName>BT_Taste_Lunaveth</defName>
+    <label>lunaveth blood</label>
+    <description>Cold, faintly acidic moonlight blood. The drinker feels small, fey and untouched by acid, though their body fights sickness poorly.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <PsychicSensitivity>0.1</PsychicSensitivity>
+          <ImmunityGainSpeed>-0.1</ImmunityGainSpeed>
+        </statOffsets>
+        <statFactors>
+          <SM_AcidDmgMult>0.7</SM_AcidDmgMult>
+          <SM_BodySizeMultiplier>0.9</SM_BodySizeMultiplier>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <BloodTastes.BloodTasteDef MayRequire="DanZinagri.BigSmall.Lepthera,RedMattis.BigSmall.Core">
+    <defName>BT_Lunaveth</defName>
+    <xenotypes>
+      <li>Lepthera_Lunaveth</li>
+    </xenotypes>
+    <hediff>BT_Taste_Lunaveth</hediff>
+  </BloodTastes.BloodTasteDef>
+
+</Defs>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Rimbound - Novakin Xenotype. -->
+  <HediffDef ParentName="BT_BloodTasteBase" MayRequire="Airo.RimboundNovakinXenotype">
+    <defName>BT_Taste_Novakin</defName>
+    <label>novakin blood</label>
+    <description>Novakin blood is fuel with a western kick. It's a taste reminiscent of the stars, and unfortunately of star travel.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <ComfyTemperatureMax>24</ComfyTemperatureMax>
+        </statOffsets>
+        <statFactors>
+          <Flammability>0.25</Flammability>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <BloodTastes.BloodTasteDef MayRequire="Airo.RimboundNovakinXenotype">
+    <defName>BT_Novakin</defName>
+    <xenotypes>
+      <li>RB_Novakin</li>
+    </xenotypes>
+    <hediff>BT_Taste_Novakin</hediff>
+  </BloodTastes.BloodTasteDef>
+
+</Defs>

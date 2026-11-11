@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Yet another neko xenotype - Nekotech. Written around its mechanitor side rather than the catgirl one; could join
+       the Feline taste instead, or start a mechanitor family if more mech-themed xenotypes turn up. -->
+  <HediffDef ParentName="BT_BloodTasteBase" MayRequire="StarlightEllie.Nekotech.Xenotype">
+    <defName>BT_Taste_Nekotech</defName>
+    <label>nekotech blood</label>
+    <description>Sweet blood with a plasteel tang, laced with high-tech mechanoid byproducts.</description>
+    <stages>
+      <li>
+        <statFactors>
+          <MechRepairSpeed>1.3</MechRepairSpeed>
+          <ButcheryMechanoidSpeed>1.3</ButcheryMechanoidSpeed>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <BloodTastes.BloodTasteDef MayRequire="StarlightEllie.Nekotech.Xenotype">
+    <defName>BT_Nekotech</defName>
+    <xenotypes>
+      <li>SE_Nekotech</li>
+    </xenotypes>
+    <hediff>BT_Taste_Nekotech</hediff>
+  </BloodTastes.BloodTasteDef>
+
+</Defs>

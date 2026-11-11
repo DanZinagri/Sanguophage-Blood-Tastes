@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Spite the Sky: Fer'Liebor Xenotype. -->
+  <HediffDef ParentName="BT_BloodTasteBase" MayRequire="sinner.xenotype.bun">
+    <defName>BT_Taste_Fer_Liebor</defName>
+    <label>Fer'Liebor blood</label>
+    <description>This blood is feral and raw, animalistic in the truest sense of the word.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <GlobalLearningFactor>-0.1</GlobalLearningFactor>
+          <MoveSpeed>0.2</MoveSpeed>
+        </statOffsets>
+        <statFactors>
+          <MeleeDamageFactor>1.05</MeleeDamageFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <BloodTastes.BloodTasteDef MayRequire="sinner.xenotype.bun">
+    <defName>BT_Fer_Liebor</defName>
+    <xenotypes>
+      <li>Fer_Liebor</li>
+    </xenotypes>
+    <hediff>BT_Taste_Fer_Liebor</hediff>
+  </BloodTastes.BloodTasteDef>
+
+</Defs>

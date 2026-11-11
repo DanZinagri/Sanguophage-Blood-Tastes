@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Erin's Experiment (Expie). -->
+  <HediffDef ParentName="BT_BloodTasteBase" MayRequire="Erin.Expie">
+    <defName>BT_Taste_Expie</defName>
+    <label>expie blood</label>
+    <description>This yellow blood carries strong traces of the healing-tuned chemistry they were enhanced with.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <InjuryHealingFactor>0.5</InjuryHealingFactor>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <BloodTastes.BloodTasteDef MayRequire="Erin.Expie">
+    <defName>BT_Expie</defName>
+    <xenotypes>
+      <li>ERN_Expie</li>
+    </xenotypes>
+    <hediff>BT_Taste_Expie</hediff>
+  </BloodTastes.BloodTasteDef>
+
+</Defs>

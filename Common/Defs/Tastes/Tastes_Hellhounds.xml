@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Hellhounds (requires Big and Small - Genes & More, so SM_ stats are safe). -->
+  <HediffDef ParentName="BT_BloodTasteBase" MayRequire="grtsk.hellhounds">
+    <defName>BT_Taste_Hellhound</defName>
+    <label>hellhound blood</label>
+    <description>Hellhound blood runs scorching. The aftertaste is aggressive, exotic, and fluffy, much like the source.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <ComfyTemperatureMin>4</ComfyTemperatureMin>
+          <ComfyTemperatureMax>10</ComfyTemperatureMax>
+        </statOffsets>
+        <statFactors>
+          <MeleeDamageFactor>1.1</MeleeDamageFactor>
+          <Flammability>0.5</Flammability>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <BloodTastes.BloodTasteDef MayRequire="grtsk.hellhounds">
+    <defName>BT_Hellhound</defName>
+    <xenotypes>
+      <li>grtsk_Hellhound</li>
+    </xenotypes>
+    <hediff>BT_Taste_Hellhound</hediff>
+  </BloodTastes.BloodTasteDef>
+
+</Defs>
