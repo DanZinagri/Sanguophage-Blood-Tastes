@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Umamusume: Rim Derby (requires only Harmony, so vanilla stats only). -->
+  <HediffDef ParentName="BT_BloodTasteBase" MayRequire="JTC.Honseseggs">
+    <defName>BT_Taste_Umamusume</defName>
+    <label>umamusume blood</label>
+    <description>Bright, racing blood with a horse's stamina in it. The drinker's legs itch to run and their back takes loads easily, though scrapes and bruises heal a little slower.</description>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>0.3</MoveSpeed>
+          <ComfyTemperatureMin>-3</ComfyTemperatureMin>
+        </statOffsets>
+        <statFactors>
+          <CarryingCapacity>1.15</CarryingCapacity>
+          <InjuryHealingFactor>0.85</InjuryHealingFactor>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <BloodTastes.BloodTasteDef MayRequire="JTC.Honseseggs">
+    <defName>BT_Umamusume</defName>
+    <xenotypes>
+      <li>JTCUmamusume</li>
+    </xenotypes>
+    <hediff>BT_Taste_Umamusume</hediff>
+  </BloodTastes.BloodTasteDef>
+
+</Defs>
