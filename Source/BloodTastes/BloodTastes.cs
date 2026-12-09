@@ -113,6 +113,11 @@ namespace BloodTastes
                 }
             }
             drugForHigh.RemoveAll(pair => pair.Key.IsAddiction || pair.Key.HasComp(typeof(HediffComp_DrugEffectFactor)));
+            // A modded drug that gives a vanilla or DLC hediff no official drug gives is causing a side effect, not
+            // a high: Vanilla Brewing Expanded's energy drink adds toxic buildup, which would otherwise turn every
+            // pawn with toxic buildup into an energy drink. Official drugs load first, so they keep their highs.
+            drugForHigh.RemoveAll(pair => pair.Key.modContentPack != null && pair.Key.modContentPack.IsOfficialMod
+                && (pair.Value.modContentPack == null || !pair.Value.modContentPack.IsOfficialMod));
         }
 
         // source is the pawn drunk from; for a corpse, its inner pawn, which keeps its xenotype and hediffs.
